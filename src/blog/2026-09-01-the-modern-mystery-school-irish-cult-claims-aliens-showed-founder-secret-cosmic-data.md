@@ -1,6 +1,6 @@
 ---
 layout: article
-title: The Modern Mystery School - Irish cult claims aliens showed founder
+title: The Modern Mystery School - Irish group claims aliens showed founder
   secret 'cosmic data'
 author: Ian O'Grady
 date: 2026-09-01T20:35:00.000+01:00
